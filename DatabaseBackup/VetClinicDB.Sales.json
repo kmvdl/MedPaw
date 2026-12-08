@@ -1,0 +1,153 @@
+[{
+  "_id": {
+    "$oid": "6b184a2e372dcbf9c5240318"
+  },
+  "SaleId": "56d261c5-ebdb-4f5f-a8a9-51cdbac1b28b",
+  "ServiceId": "b53b99db-3c37-4a76-b65d-d32ccfc175bf",
+  "ServiceType": "Consultation",
+  "PetName": "Cody",
+  "OwnerName": "Kim",
+  "TotalAmount": {
+    "$numberDecimal": "800"
+  },
+  "SaleDate": {
+    "$date": "2026-12-08T18:19:26.786Z"
+  },
+  "Status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b184a60372dcbf9c524031b"
+  },
+  "SaleId": "397851e6-edfb-49bb-b918-9191efee5c97",
+  "ServiceId": "02a8539b-bfee-4d56-a569-8ea9a1641a22",
+  "ServiceType": "Vaccination",
+  "PetName": "Cody",
+  "OwnerName": "Kim",
+  "TotalAmount": {
+    "$numberDecimal": "800"
+  },
+  "SaleDate": {
+    "$date": "2026-12-08T18:20:16.534Z"
+  },
+  "Status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b184acd372dcbf9c524031f"
+  },
+  "SaleId": "b1682835-45ba-4e2b-8031-d6fd0d677a43",
+  "ServiceId": "a2fa5c66-5f41-414a-a9a8-f4012cd24ad5",
+  "ServiceType": "Vaccination",
+  "PetName": "Cody",
+  "OwnerName": "Kim",
+  "TotalAmount": {
+    "$numberDecimal": "1500"
+  },
+  "SaleDate": {
+    "$date": "2026-12-08T18:22:05.565Z"
+  },
+  "Status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b184ce05402be064991f6b8"
+  },
+  "SaleId": "31b94724-c8c8-4b86-8dea-a84ba505f20b",
+  "ServiceId": "88f8627e-bb0b-4a84-aefc-ff2371d10e4d",
+  "ServiceType": "Consultation",
+  "PetName": "Cody",
+  "OwnerName": "Kim",
+  "TotalAmount": {
+    "$numberDecimal": "1500"
+  },
+  "SaleDate": {
+    "$date": "2026-12-08T18:30:56.332Z"
+  },
+  "Status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b184ceb5402be064991f6bb"
+  },
+  "SaleId": "39d5fa4f-68c1-4005-adfe-23d86765ad1e",
+  "ServiceId": "297a3e18-a570-4c1f-ac44-eada05dfb293",
+  "ServiceType": "Vaccination",
+  "PetName": "Cody",
+  "OwnerName": "Kim",
+  "TotalAmount": {
+    "$numberDecimal": "1500"
+  },
+  "SaleDate": {
+    "$date": "2026-12-08T18:31:07.939Z"
+  },
+  "Status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b18544f574d123bd58a2153"
+  },
+  "SaleId": "60f5a166-d707-4466-a7b7-b2bdc4230506",
+  "ServiceId": "00300dfc-c1ca-4305-9e32-41609e7ba868",
+  "ServiceType": "Vaccination",
+  "PetName": "Cody",
+  "OwnerName": "Kim",
+  "TotalAmount": {
+    "$numberDecimal": "1400"
+  },
+  "SaleDate": {
+    "$date": "2026-12-08T19:02:39.212Z"
+  },
+  "Status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b18546f574d123bd58a2156"
+  },
+  "SaleId": "593e8534-6084-4e41-873e-0bfc67c5f4bd",
+  "ServiceId": "6fbaf813-6c15-4604-a29f-cb49bbe09e5c",
+  "ServiceType": "Consultation",
+  "PetName": "Pepper",
+  "OwnerName": "Kim",
+  "TotalAmount": {
+    "$numberDecimal": "1400"
+  },
+  "SaleDate": {
+    "$date": "2026-12-08T19:03:11.696Z"
+  },
+  "Status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b185ed59f31a98fc76ad40e"
+  },
+  "SaleId": "1b308c1f-4d06-4f42-a38e-062f96373e48",
+  "ServiceId": "6da2921c-54e3-4259-910d-051debf8c64f",
+  "ServiceType": "Consultation",
+  "PetName": "Cody",
+  "OwnerName": "Kim",
+  "TotalAmount": {
+    "$numberDecimal": "1400"
+  },
+  "SaleDate": {
+    "$date": "2026-12-08T19:47:33.951Z"
+  },
+  "Status": "Paid"
+},
+{
+  "_id": {
+    "$oid": "6b185ee89f31a98fc76ad411"
+  },
+  "SaleId": "b1a7c0bc-d0a0-4b67-a004-776740fc265c",
+  "ServiceId": "31ae9854-31c2-4382-9491-b356c6cd38f5",
+  "ServiceType": "Vaccination",
+  "PetName": "Pepper",
+  "OwnerName": "Kim",
+  "TotalAmount": {
+    "$numberDecimal": "1400"
+  },
+  "SaleDate": {
+    "$date": "2026-12-08T19:47:52.891Z"
+  },
+  "Status": "Paid"
+}]

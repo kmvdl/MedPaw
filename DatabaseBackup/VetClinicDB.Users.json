@@ -1,0 +1,20 @@
+[{
+  "_id": {
+    "$oid": "6b184971372dcbf9c5240313"
+  },
+  "UserId": "7c4e7eab-40de-4b87-933b-f755db8fb194",
+  "Name": "System Administrator",
+  "Username": "admin",
+  "Password": "admin123",
+  "UserType": "Admin"
+},
+{
+  "_id": {
+    "$oid": "6b184992372dcbf9c5240314"
+  },
+  "UserId": "5ecb3989-8b8f-4bc9-8e35-66c30b77ca74",
+  "Name": "Kim",
+  "Username": "vidal",
+  "Password": "password",
+  "UserType": "User"
+}]

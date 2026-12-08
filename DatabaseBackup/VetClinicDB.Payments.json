@@ -1,0 +1,84 @@
+[{
+  "_id": {
+    "$oid": "6b184ab3372dcbf9c524031d"
+  },
+  "PaymentId": "c4ab67d0-39fa-430c-a25b-cc05137d6ae9",
+  "SaleId": "e457ab51-2ace-42f5-88e4-9b528968162d",
+  "TotalAmount": {
+    "$numberDecimal": "800"
+  },
+  "PaymentMethod": "Cash",
+  "PaymentDate": {
+    "$date": "2026-12-08T18:21:30.374Z"
+  },
+  "PetId": "80159605-92ba-420d-b07f-2d6b5b049703",
+  "AmountPaid": {
+    "$numberDecimal": "800"
+  },
+  "Balance": {
+    "$numberDecimal": "0"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185443574d123bd58a2151"
+  },
+  "PaymentId": "aecb56a5-bb67-47ba-a840-99fed3c47dfc",
+  "SaleId": "12c2f36a-8939-4605-958a-cf9be6c24deb",
+  "TotalAmount": {
+    "$numberDecimal": "1500.00"
+  },
+  "PaymentMethod": "Cash",
+  "PaymentDate": {
+    "$date": "2026-12-08T19:02:08.904Z"
+  },
+  "PetId": "80159605-92ba-420d-b07f-2d6b5b049703",
+  "AmountPaid": {
+    "$numberDecimal": "1500"
+  },
+  "Balance": {
+    "$numberDecimal": "-0.00"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185f039f31a98fc76ad413"
+  },
+  "PaymentId": "c6a1d06f-8d3f-4269-95ee-3244d210bc66",
+  "SaleId": "13086bca-ebfe-4b29-89f7-cbb561cf5869",
+  "TotalAmount": {
+    "$numberDecimal": "1400.00"
+  },
+  "PaymentMethod": "Cash",
+  "PaymentDate": {
+    "$date": "2026-12-08T19:47:56.693Z"
+  },
+  "PetId": "80159605-92ba-420d-b07f-2d6b5b049703",
+  "AmountPaid": {
+    "$numberDecimal": "1400"
+  },
+  "Balance": {
+    "$numberDecimal": "-0.00"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b185f0f9f31a98fc76ad414"
+  },
+  "PaymentId": "fd7226aa-9038-42f5-8bbd-222d9cccc8ec",
+  "SaleId": "b702a444-b12a-474f-9501-bcda44420189",
+  "TotalAmount": {
+    "$numberDecimal": "800.00"
+  },
+  "PaymentMethod": "GCash",
+  "PaymentDate": {
+    "$date": "2026-12-08T19:47:56.693Z"
+  },
+  "PetId": "7e177d9d-1908-4083-b0ce-5fd3773e6f6a",
+  "AmountPaid": {
+    "$numberDecimal": "800"
+  },
+  "Balance": {
+    "$numberDecimal": "-0.00"
+  }
+}]

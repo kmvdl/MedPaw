@@ -1,0 +1,80 @@
+[{
+  "_id": {
+    "$oid": "6b184a2e372dcbf9c5240317"
+  },
+  "ConsultationId": "b53b99db-3c37-4a76-b65d-d32ccfc175bf",
+  "UserId": "5ecb3989-8b8f-4bc9-8e35-66c30b77ca74",
+  "PetId": "80159605-92ba-420d-b07f-2d6b5b049703",
+  "ConsultationDate": {
+    "$date": "2026-12-08T18:19:13.630Z"
+  },
+  "ReasonForVisit": "napakakulet",
+  "Diagnosis": null,
+  "OwnerName": "Kim",
+  "PetName": "Cody",
+  "Veterinarian": "Doc James",
+  "Price": {
+    "$numberDecimal": "500"
+  },
+  "IsPaid": true
+},
+{
+  "_id": {
+    "$oid": "6b184ce05402be064991f6b7"
+  },
+  "ConsultationId": "88f8627e-bb0b-4a84-aefc-ff2371d10e4d",
+  "UserId": "5ecb3989-8b8f-4bc9-8e35-66c30b77ca74",
+  "PetId": "80159605-92ba-420d-b07f-2d6b5b049703",
+  "ConsultationDate": {
+    "$date": "2026-12-08T18:30:45.149Z"
+  },
+  "ReasonForVisit": "adasdasd",
+  "Diagnosis": null,
+  "OwnerName": "Kim",
+  "PetName": "Cody",
+  "Veterinarian": "asdsad",
+  "Price": {
+    "$numberDecimal": "500"
+  },
+  "IsPaid": true
+},
+{
+  "_id": {
+    "$oid": "6b18546f574d123bd58a2155"
+  },
+  "ConsultationId": "6fbaf813-6c15-4604-a29f-cb49bbe09e5c",
+  "UserId": "5ecb3989-8b8f-4bc9-8e35-66c30b77ca74",
+  "PetId": "7e177d9d-1908-4083-b0ce-5fd3773e6f6a",
+  "ConsultationDate": {
+    "$date": "2026-12-08T19:03:02.933Z"
+  },
+  "ReasonForVisit": "dsadasd",
+  "Diagnosis": null,
+  "OwnerName": "Kim",
+  "PetName": "Pepper",
+  "Veterinarian": "sasdas",
+  "Price": {
+    "$numberDecimal": "500"
+  },
+  "IsPaid": true
+},
+{
+  "_id": {
+    "$oid": "6b185ed59f31a98fc76ad40d"
+  },
+  "ConsultationId": "6da2921c-54e3-4259-910d-051debf8c64f",
+  "UserId": "5ecb3989-8b8f-4bc9-8e35-66c30b77ca74",
+  "PetId": "80159605-92ba-420d-b07f-2d6b5b049703",
+  "ConsultationDate": {
+    "$date": "2026-12-08T19:47:26.580Z"
+  },
+  "ReasonForVisit": "dsadadasd",
+  "Diagnosis": null,
+  "OwnerName": "Kim",
+  "PetName": "Cody",
+  "Veterinarian": "",
+  "Price": {
+    "$numberDecimal": "500"
+  },
+  "IsPaid": true
+}]

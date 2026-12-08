@@ -1,0 +1,13 @@
+[{
+  "_id": {
+    "$oid": "6b185997ce37f5f8aefe963d"
+  },
+  "InventoryId": "97aee422-4c27-4092-bf5d-9a836b837cfa",
+  "ItemName": "Royal canin",
+  "Category": "Pet Food",
+  "Quantity": 100,
+  "UnitPrice": {
+    "$numberDecimal": "5"
+  },
+  "Status": "Available"
+}]
